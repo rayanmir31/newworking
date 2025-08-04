@@ -1,0 +1,307 @@
+.image1{
+    width: 250px;
+    border: 1px solid gray;
+    border-top: 0px;
+    border-bottom: 0px;
+    border-left: 0px;
+    padding: 10px;
+    
+}
+.navlist{
+    display: inline-block;
+    font-size: 23px;
+    padding: 10px;
+   
+}
+
+#option{
+    font-size: 23px;
+    border: 0px;
+    width: 130px;
+}
+.heading1{
+    color: darkgreen
+}
+#p1{
+    text-indent: 10px;
+    text-align: center;
+    width: 800px;
+    margin-left: 0px;
+    
+}
+.navbar{
+   margin-left: 50px;
+   width: 100%;
+
+}
+.body1{
+    margin-left: 110px;
+  
+   
+    
+}
+#p1{
+ font-size:medium;  
+    width: 700px;
+    text-align: justify;
+    color: grey;
+}
+#firstpng{
+    width: 500px;
+   position: absolute ;
+   bottom: 500px;
+   left: 900px;
+}
+.body{
+     width:100%;
+    height: 400px;
+    border: 3px solid rgb(228, 227, 227);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow:  0px 5px 4px rgb(228, 227, 227);
+   
+    
+}
+#secondpng{
+     width: 500px;
+     padding-top: 100px;
+   
+}
+.body2{
+    margin-left: 110px;
+   
+}
+.p2{
+    font-size:medium;  
+    width: 700px;
+    text-align: justify;
+    color: grey;
+     position: relative;
+   bottom: 400px;
+   left: 600px;
+}
+.heading2{
+     position: relative;
+   bottom: 420px;
+   left: 600px;
+   color: darkgreen;
+}
+.box{
+      width:100%;
+    height: 500px;
+    border: 3px solid rgb(228, 227, 227);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow:  0px 5px 4px rgb(228, 227, 227);
+     
+}
+body{
+     width:100%;
+}
+#mali{
+    width: 200px;
+    border-radius: 50%;
+}
+.body3{
+     /* margin-left: 250px; */
+}
+#heading3{
+    color: darkgreen;
+    font-size: 50px;
+}
+.p3{
+     font-size:medium;  
+    width: 700px;
+    text-align: justify;
+    color: grey;
+}
+.p4{
+    
+font-size:medium;  
+
+color: grey;
+}
+.box2{
+     width:100%;
+    height: 700px;
+    border: 3px solid rgb(228, 227, 227);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow:  0px 5px 4px rgb(228, 227, 227);
+     
+}
+#heading4{
+    color: darkgreen;
+    font-size: 50px;
+    position: relative;
+    left: 60px;
+}
+#webmobile{
+    width: 300px;
+    border: 5px solid white;
+    display: inline-block;
+     border-radius: 40px;
+      transition: 0.5s;
+      
+  
+}
+#webmobile:hover{
+   transform: scale(1.1);
+   box-shadow: 0px 0px 14px rgb(72, 72, 72);
+}
+.image2{
+    width: 300px;
+    height: 200px;
+    border-radius: 35px;
+    
+}
+#flutter{
+     width: 300px;
+    border: 5px solid white;
+    display: inline-block;
+     border-radius: 40px;
+       transition: 0.5s;
+    
+}
+#flutter:hover{
+   transform: scale(1.1);
+    box-shadow: 0px 0px 14px rgb(72, 72, 72);}
+#graphic{
+      width: 300px;
+    border: 5px solid white;
+    display: inline-block;
+     border-radius: 40px;
+      transition: 0.5s;
+    
+}
+#graphic:hover{
+   transform: scale(1.1);
+    box-shadow: 0px 0px 14px rgb(72, 72, 72);}
+#digi{
+      width: 300px;
+    border: 5px solid white;
+    display: inline-block;
+     border-radius: 40px;
+      transition: 0.5s;
+    
+}
+ #digi:hover{
+   transform: scale(1.1);
+    box-shadow: 0px 0px 14px rgb(72, 72, 72);}
+#block{
+      width: 300px;
+    border: 5px solid white;
+    display: inline-block;
+    border-radius: 40px;
+     transition: 0.5s;
+}
+ #block:hover{
+   transform: scale(1.1);
+    box-shadow: 0px 0px 14px rgb(72, 72, 72);}
+.body4{
+     width:100%;
+    height: 1000px;
+    border: 3px solid rgb(228, 227, 227);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow:  0px 5px 4px rgb(228, 227, 227);
+    
+    
+}
+.box3{
+      
+      width: 100%;
+
+    }
+    #space{
+        border: 1px solid white;
+      
+    }
+    #heading5{
+        color: darkgreen;
+    font-size: 50px;
+    }
+    #collages{
+        border: 1px solid white;
+        width: 1400px;
+        height: 500px;
+         border-collapse:0px ;
+    }
+.pic1{
+    width: 20%;
+    height: 200px;
+    
+}
+.pic2{
+    width: 40%;
+   
+}
+#down{
+    position: relative;
+    top: 175px;
+}
+.box4{
+     width:100%;
+    height: 1100px;
+    border: 3px solid rgb(228, 227, 227);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    box-shadow:  0px 5px 4px rgb(228, 227, 227);
+}
+#heading6{
+    color: gray;
+}
+#textarea{
+    width: 100%;
+    height: 150px;
+}
+#textarea:focus{
+    outline-color: rgb(121, 121, 232);
+}
+#fieldset{
+    width: 600px;
+}
+.input{
+    width: 100%;
+    height: 30px;
+   
+}
+.input:focus{
+   outline-color: rgb(92, 92, 226);
+}
+#submit{
+    width: 400px;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+    background-color: darkgreen;
+    border-radius: 10px;
+    border: 0px;
+}
+.box5{
+       width:100%;
+    height: 700px;
+    border: 1px solid rgb(142, 138, 138);
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+   
+}
+#image3{
+    margin-left: 200px;
+    position: relative;
+    top: 130px;
+}
+#table{
+    display: inline-block;
+   position: relative;
+   top: 30px;
+}
+.lasting{
+    color: green;
+}
